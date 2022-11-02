@@ -6,4 +6,4 @@ A class is a blueprint for creating objects (a particular data structure), provi
 
 ### Examples
 
-![image](https://user-images.githubusercontent.com/112140788/199382841-f7eb306c-de83-4be5-9b26-127a135fcf0a.png)
+![image](https://user-images.githubusercontent.com/112140788/199382892-5736bb03-f87e-4b88-b3c7-6512c99ea11d.png)
