@@ -6,7 +6,7 @@ Attributes are data members (class variables and instance variables) and methods
 ### Examples
 `class box
  {
-   int stuff;
+   int stuff;<br />
    bool doodad;
    string thingy;
  }`
