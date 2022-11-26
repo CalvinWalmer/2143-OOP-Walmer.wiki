@@ -2,12 +2,12 @@
 Composition is the design technique in object-oriented programming to implement has-a relationship between objects.
 ## Examples
 ```
-class Page{}
+class Page{};
 
 class Book
 {
     Page page;
-}
+};
 ```
 Book "has-a" Page
 
