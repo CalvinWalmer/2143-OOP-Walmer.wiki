@@ -13,7 +13,7 @@ class Person
 
 class Student : public Person
 {
-    private:
+    public:
         string major;
 }
 ```
