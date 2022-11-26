@@ -1,4 +1,3 @@
-# Abstraction
 ### Definition: 
 Abstraction is the concept of object-oriented programming that “shows” only essential attributes and “hides” unnecessary information.
 
