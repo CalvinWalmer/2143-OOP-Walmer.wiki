@@ -3,7 +3,8 @@ A constructor is a special method of a class or structure in object-oriented pro
 
 ## Examples
 
-```class Box
+```
+class Box
 {
     int contents;
     
@@ -12,3 +13,4 @@ A constructor is a special method of a class or structure in object-oriented pro
         contents = 275;
     }
 {
+```
