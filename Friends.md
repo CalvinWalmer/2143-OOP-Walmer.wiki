@@ -19,3 +19,5 @@ class Person
     friend bool Bank::isRealPerson(string)
 };
 ```
+
+Bank is allowed to access the private data member "SSN" of a Person.
